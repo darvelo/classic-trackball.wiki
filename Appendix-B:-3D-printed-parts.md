@@ -2,7 +2,6 @@
 Not everyone has access to a 3D-printer. [That's why we sell kits with everything you need to build a Ploopy Trackball](https://www.ploopy.co/product/trackball-full-kit-preorder/4). Here's why that's great for you:
 
 - You get all of the 3D-printed parts, guaranteed free of manufacturing defects
-- Support material will be broken off for you, so you won't have to worry about breaking your parts while removing supports
 - You won't waste time spending hours tweaking settings
 - We guarantee it will fit together *perfectly*; buttons won't stick, and will have just the right resistance
 
