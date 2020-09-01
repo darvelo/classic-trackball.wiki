@@ -143,8 +143,6 @@ Prepare the following components:
 - The pin on the flat side of the scroll wheel will stick out 10.4mm when the pin is fully inserted.
 - The pin on the other side of the scroll wheel will stuck out 13.6mm when the pin is fully inserted.
 
-This might require some force, but it's probably doable without a hammer.
-
 ## Step 21: Thread silicone ring onto scroll wheel
 ![](https://lh3.googleusercontent.com/TF1RWtjWWxu4aAqEoVFbjNDBwDcoDwINdf4YaKAE36ttCOhKzwoELo0A0fS3qhWAtHWZJ7jamgt3U-c8oHxCQVFUn9MCYXnpyoH2UWGsRVfmh-x9wWD-BSrmS_jeaRzwXstj7oMi6C0Cot9Jc5_fcT56P8GbeYNxBs2YJ4qFoGO9ENadi6MGCx93VF8cIjBoyeyamla9edj-t9sB2KDR8_IecOEPmvvgLC1j8BQY7vCMutMtffckA6lH0c2hRv8lJBFLl5ALY6QESzcrbP5YCWb1naM4nm9oEJCt2oW60EouksKNg0n0xhSOZdI0dCzr7wBg_xuC0QjZXceODUPxa-GHU8GHA4xOA_GpIa-qVS7BKcwWa-JJ1jIucSeHnyrxBZtILxNjnsdwVROjwWsPJM3xGk9K1__ALcTq-eOoV7f7XTKeNmHBkOfAwW6Ctvd_N1EZrCE8FXuunM4tJShthU-7yr4oGCFRWAbzjrelyv0LCnKEic8daq47eioAGfJjYrKJZAXWB5mTBv8TspniGyqj_SQO1E2y2IG3p8gmT577UzYldinbiF2yJfB1aRlX_fBZP1O1TMxLbyOQ-X9yD7l7NRCkORA1cRV_N1oEXh5xBZbmAY5vTzO9dr1jfpT2WacgWsaM7Tr-7Q1emlGCptjloYPTIsmbJq2k81EouHc9rlBPLZb4A4V3xC5Q1BNlsm_Mko1Rh9CUoQ17uUL_fEP2WIrmjUbko7qB8kyX64wa6g4=w1454-h969-no)
 
