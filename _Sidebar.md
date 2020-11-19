@@ -19,9 +19,11 @@
 
 [[Appendix C: QMK Firmware Programming]]
 
-[[Appendix D: Hardware]]
+[[Appendix D: Programming QMK on Older Ploopy Devices]]
 
 [[Appendix E: Firmware Programming (Non QMK Devices)]]
+
+[[Appendix F: Hardware]]
 
 # Legal
 [[GNU Free Documentation License]]
