@@ -17,9 +17,11 @@
 
 [[Appendix B: 3D-printed parts]]
 
-[[Appendix C: Firmware programming]]
+[[Appendix C: QMK Firmware Programming]]
 
 [[Appendix D: Hardware]]
+
+[[Appendix E: Firmware Programming (Non QMK Devices)]]
 
 # Legal
 [[GNU Free Documentation License]]
