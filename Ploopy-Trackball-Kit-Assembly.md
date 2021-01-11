@@ -101,6 +101,7 @@ Prepare the following components:
 - **Ensure that the plastic part is oriented correctly**
 - The plastic part requires a bit of force to get into the PCB; be careful not to damage the electronics assembly
 - Press the plastic part on its edges, NOT the middle, as you may break the part if you depress the middle too hard
+- *Note*: Once you've finished building the trackball, if the wheel is spinning poorly or sticking in some places, then it's probably because the scroll wheel holder holder isn't flush against the PCB. All kits come with a spare scroll wheel holder holder, so try replacing it and see if that fixes the issue.
 
 ## Step 14: Preparing the base
 ![](https://lh3.googleusercontent.com/gY0AXS8PI-ope8UwUdbVAsQjD1ZyYh1XOW3ieBNns2omRVPw2t6v1j5Z13BsA1-3bYHuUzPZLGjqmnCv2G5nx4ZcSdiAXHZUKKhAspo-v0zE6HSIn4qwl8dn2w0h8Lm5bt9UVsWkDQ1HAVvv2m7GA2RCCDN2Eos7Ho8cyUGPVFhwy5N014GzVUpIoZhRAfY8nWH8MAp8hUeh46xI3rs-xh10yzmXOJWrabOtTAe9gS_tuEjjT5olTlY9R3k_rpsriYih6HK6Hoby06exZdIG4uV3xlaRjBRkxq_S49DTf_D0YYi-SXkDbW_wenzjWzfo4yMrnNmTCgqbTcF7xZ3_w4EXF0TbFQ6kgXoexVUC7Vatni_4WmWrhNIjIRNTtwve13LUFOKjjfiCVOMTdSXsWvVMKRMX1onb_eU994AFvHaWs9-gj5egvFmvK1NLTDTmKAV1EXNxThU0EGO9Jb2cScTszi1fPpzBb03juTgPzdTBE0QLj6Bzu25zhh5pZF2Rph2oxQOjZBVtTBdV7pCFhciJ67V9FQGfAJRuamQjKOl1QsUdeoTrDgbUDvlv1SLrZ4NnECWa-RzoJeMFcekvbXmGCH2I-tHVxDEeUEnrNwWUwpvMNWQwcGVI7ZvlgKdM0L7TEOOhC_KIhd2HMlYf8Xkimt7BVgOCNXn9XstkZRprTAyFzDTibVDh-8Jyo-WXheSPAvRAyO_-IomNCSoslSFG2ljJascFTGAhaQStF4lvxZ0=w1454-h969-no)
