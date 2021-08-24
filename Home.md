@@ -2,6 +2,6 @@ So, you want to build a Ploopy Trackball, eh? Or, maybe you want to replace some
 
 **Bought a kit and itching to get it built?** --> Get started by going to [[Ploopy Trackball Kit Assembly]].
 
-**Looking to purchase a kit with everything you need to build a Ploopy Trackball?** --> [Check out the Ploopy store](https://www.ploopy.co/shop/trackball/2).
+**Looking to purchase a kit with everything you need to build a Ploopy Trackball?** --> [Check out the Ploopy store](https://ploopy.co/product-category/trackball/classic/).
 
 **Building a Ploopy Trackball from scratch?** --> Get started by going to [[1. Introduction]].
